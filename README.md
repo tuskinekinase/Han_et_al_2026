@@ -12,7 +12,7 @@ The current code repository contains MATLAB codes used for Han et al. (2026).
 
 ## 3. Auditory Electrophysiology
 - Electrophysiological signals were collected using an RZ2 multiprocessor, RS4 data streamer, and accompanying software (Synapse, TDT). Single-unit responses were isolated offline using OpenSorter and OpenExplorer (TDT).
-- A series of custom code was written to extract only sorted data from TDT tanks after processing through OpenSorter and OpenExplorer. Unit raster data were saved into a data structure together with calculated firing rates, as well as Rayleigh statistics and vector strength (for trill and flat FM responses only).
+- A series of custom code was written to extract only sorted data from TDT tanks after processing through OpenSorter and OpenExplorer. Unit raster data and spike waveform data were saved into a data structure together with calculated firing rates, as well as Rayleigh statistics and vector strength (for trill and flat FM responses only).
 - Plotting code for unit profiles (including FRA and trill FM) used for Figure 3 is also included.
 - Although trill unit extraction code is included as an example, it is adviced to write your own code extraction tool to fit your recording condition and data structure.
 
@@ -27,3 +27,6 @@ The current code repository contains MATLAB codes used for Han et al. (2026).
 ### 4.2 Population Trajectory Analysis
 - The current folder contains codes for unit equal-N resampling, PCA analysis and Euclidean distance analysis.
 - Plotting code is incorporated into the analysis codes.
+
+### 4.3 Misc
+- Codes for additional analysis as requested during the review process.
